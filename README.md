@@ -23,6 +23,7 @@ I’m actively looking for Full Stack, Backend, or Frontend developer roles (rem
 Tech Stack: Python, FastAPI, Hugging Face BLIP/CLIP models
 Description: POST endpoint that generates AI-based captions for uploaded images. Practical AI integration in a backend API. Summarizes text & images using AI models
 Live: https://ai-api-6.onrender.com/caption Running Live
+### [https://github.com/ManibalaSinha/ResearchAgent]
 ### [DevStations] GCP: Backend URL: https://devstations-server-6351281086.us-central1.run.app
 GCP: Frontend URL: URL: https://devstations-client-6351281086.us-central1.run.app
 Tech: Cloud Run, Docker, Artifact Registry, IAM, gcloud CLI
