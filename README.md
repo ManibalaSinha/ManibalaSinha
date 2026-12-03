@@ -19,6 +19,10 @@ I’m actively looking for Full Stack, Backend, or Frontend developer roles (rem
 ---
 ### [(https://github.com/ManibalaSinha/PayFlow)]
 ### [https://github.com/ManibalaSinha/concurrentApi]
+### AI Image Captioning API (https://github.com/ManibalaSinha/ai-api)
+Tech Stack: Python, FastAPI, Hugging Face BLIP/CLIP models
+Description: POST endpoint that generates AI-based captions for uploaded images. Practical AI integration in a backend API. Summarizes text & images using AI models
+Live: https://ai-api-6.onrender.com/caption Running Live
 ### [DevStations] GCP: Backend URL: https://devstations-server-6351281086.us-central1.run.app
 GCP: Frontend URL: URL: https://devstations-client-6351281086.us-central1.run.app
 Tech: Cloud Run, Docker, Artifact Registry, IAM, gcloud CLI
@@ -31,11 +35,6 @@ Backend: https://devstations-5.onrender.com/ Running Live
 Tech: Cloud Run, Docker, Artifact Registry, IAM, gcloud CLI, REACT, Typescript, Python,FastAPI, PostgresSQL
 Description: A full-stack Lead Management System designed for sales teams to track, organize, and manage customer leads efficiently. Built with a React frontend, FastAPI backend, and PostgreSQL database, this application supports complete CRUD operations, authentication, and role-based access
 Live: https://github.com/ManibalaSinha/Management
-
-### AI Image Captioning API (https://github.com/ManibalaSinha/ai-api)
-Tech Stack: Python, FastAPI, Hugging Face BLIP/CLIP models
-Description: POST endpoint that generates AI-based captions for uploaded images. Practical AI integration in a backend API. Summarizes text & images using AI models
-Live: https://ai-api-6.onrender.com/caption Running Live
 
 ### [Task Manager](https://github.com/ManibalaSinha/TaskManager) Visit App: https://vercel.com/manibala-sinhas-projects-273c5a77/react-api
 Tech Stack: React, Node.js, REST API, JWT auth, Express, MongoDB
